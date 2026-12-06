@@ -1,0 +1,20 @@
+{
+  "name": "textacy",
+  "package": "textacy",
+  "version": "1.0.0",
+  "title": "مكتبة textacy — مكتبة textacy للغة APL للغة APL",
+  "description": "مكتبة textacy للغة APL. كلمات عربية للغة APL تلف حزمة textacy.",
+  "entry": "textacy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textacy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textacy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textacy"
+}
